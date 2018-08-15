@@ -1,4 +1,3 @@
 # Welcome to the DaughterBoard_PayloadGCS wiki!
-This page tracks the progress of the Daughter board development
-## Aug 15, 2018
-First flight test on-board Hover1. Ran into issues with FT205 sensor crashing the DB. Working to debug
+by Matthieu Loubens and Derek Hollenbeck
+This page tracks the progress of the Daughter Board (DB) development. Click on progress page to view more. The DB is a data acquisition device used to retrieve on-board data from sensors via Serial/USB, I2C, and PWM. The DB is meant to be an agnostic solution to avoid closed source flight controllers or other roadblocks in the scientific research process. 
