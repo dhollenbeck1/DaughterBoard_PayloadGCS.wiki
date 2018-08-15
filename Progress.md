@@ -1,5 +1,5 @@
 Welcome to the DaughterBoard_PayloadGCS wiki!
-by Matthieu Loubens & Derek Hollenbeck
+* by Matthieu Loubens & Derek Hollenbeck
 
 # Current Progress
 ## Aug 15, 2018
